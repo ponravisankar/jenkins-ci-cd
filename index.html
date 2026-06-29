@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxury Watch Store</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background-color: #111;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+      font-size: 1.5em;
+      letter-spacing: 2px;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1523275335684-37898b6baf30') no-repeat center center/cover;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 2.5em;
+      font-weight: bold;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+    }
+    .card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+    .card-content {
+      padding: 20px;
+    }
+    .card-content h3 {
+      margin: 0;
+      font-size: 1.2em;
+      color: #111;
+    }
+    .card-content p {
+      font-size: 0.9em;
+      color: #555;
+      margin: 10px 0;
+    }
+    .price {
+      font-size: 1.1em;
+      font-weight: bold;
+      color: #b12704;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: #111;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background 0.3s ease;
+    }
+    .btn:hover {
+      background: #444;
+    }
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <header>⏱ Luxury Watch Store</header>
+
+  <section class="hero">
+    Timeless Elegance, Modern Design
+  </section>
+
+  <section class="products">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1518544889281-2f6e4b3b5d3a" alt="Classic Watch">
+      <div class="card-content">
+        <h3>Classic Leather Watch</h3>
+        <p>Elegant design with premium leather strap and minimalist dial.</p>
+        <div class="price">$299</div>
+        <a href="#" class="btn">Add to Cart</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1526045612212-70caf35c14df" alt="Luxury Watch">
+      <div class="card-content">
+        <h3>Luxury Chronograph</h3>
+        <p>High precision chronograph with stainless steel casing.</p>
+        <div class="price">$499</div>
+        <a href="#" class="btn">Add to Cart</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30" alt="Modern Watch">
+      <div class="card-content">
+        <h3>Modern Smart Watch</h3>
+        <p>Smart features with a sleek design for everyday wear.</p>
+        <div class="price">$399</div>
+        <a href="#" class="btn">Add to Cart</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Luxury Watch Store. All rights reserved.
+  </footer>
+</body>
+</html>
